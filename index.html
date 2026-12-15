@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f2eb">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>家的漫遊</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:#f5f2eb;color:#312b25;font-family:"PingFang TC","Microsoft JhengHei",sans-serif}
+[hidden]{display:none!important}
+main{height:100%;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 34%,#fffdf7,transparent 67%)}
+section{text-align:center;max-width:26rem}
+svg{width:104px;color:#826847}
+h1{font:500 clamp(1.8rem,5vw,2.4rem)/1.45 "Songti TC","Noto Serif TC",serif;margin:1.4rem 0 .5rem;letter-spacing:.15em;text-indent:.15em}
+p{font-size:1rem;line-height:1.75;margin:0;color:#675e53;text-wrap:balance}
+small{display:block;letter-spacing:.25em;font:500 .775rem/2 Georgia,serif;letter-spacing:.23em;color:#866f52;margin-top:1.2rem}
+progress{display:block;width:155px;height:3px;accent-color:#856846;margin:28px auto;border:none;background-color:#e7e0d4}
+progress::-webkit-progress-bar{background:#e7e0d4}progress::-webkit-progress-value{background:#856846}progress::-moz-progress-bar{background:#856846}
+button{font:inherit;border:0;border-radius:3px;background:#453d34;color:white;padding:.8rem 1.7rem;cursor:pointer;margin:1.2rem 0}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#f7f5f0}
+</style>
+</head>
+<body>
+<main id="entry">
+<section role="status" aria-live="polite">
+<svg viewBox="0 0 104 114" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+ <path fill="#e6dfd2" stroke="none" d="M38 83H71L97 107H12Z"/>
+ <path d="M6 107H98M20 106V12H84V106M29 105V20H75V105M29 91H75"/>
+ <path d="M30 21L63 29V98L30 105Z" fill="#b49c7b"/><path d="M56 62V70" stroke="#fff8e9" stroke-width="2.2"/>
+</svg>
+<small>FAMILY TOUR</small>
+<h1>家的漫遊</h1>
+<p id="note">正在準備導覽…</p>
+<progress id="progress" max="100" value="0" aria-label="載入進度"></progress>
+<button id="again" hidden>重新載入</button>
+<noscript>請在瀏覽器允許 JavaScript 後再開啟連結。</noscript>
+</section>
+</main>
+<script type="module" src="./open.js"></script>
+</body>
+</html>
